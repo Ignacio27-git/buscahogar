@@ -2356,6 +2356,10 @@ respuesta de Idealista a la petición de acuerdo.
 
 - 2026-11-09: **vídeo grabado y publicado** en Google Drive, con acceso por enlace; URL añadida al README. **Pendiente del responsable:** subir este cambio y enviar el formulario de entrega.
 
+- 2026-12-02: **presentación en PDF dentro del repositorio** (`docs/presentacion.pdf`). Motivo: la revisión de la entrega señaló que el enlace de
+  claude.ai pide iniciar sesión aunque esté compartido. El PDF se generó a partir de los ficheros de las 12 diapositivas, con Chromium; las notas del
+  orador no se incluyen. El README enlaza ahora el PDF. **Pendiente del responsable:** subir este cambio.
+
 **Para el paso 3.5:** `deploy` necesita un modo de contraseña en texto plano para Neon. Hay que decidir cómo: un indicador explícito del
 proveedor, o recurrir al texto plano cuando el proveedor rechaza el verificador.
 
