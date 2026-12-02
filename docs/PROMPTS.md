@@ -2695,3 +2695,17 @@ sirven de guion para el vídeo. La primera captura de la ficha mostró el mapa a
 > «este es el enlace del vídeo: …» · «este es enlace de las slides: …»
 
 **Observación.** El vídeo se abre sin iniciar sesión. El enlace de las slides llevaba un fragmento a una diapositiva concreta: el README conserva el enlace a la portada.
+
+---
+
+### 2026-12-02 — Presentación en PDF en el repositorio (paso 3.4b)
+
+**Tipo de tarea:** documentación
+**Forma de especificación:** aviso de la revisión de la entrega
+**Resultado:** utilizable sin cambios
+
+**Prompt:**
+
+> «me han informado de este problema con el TFM: "Tus slides de Claude requieren iniciar sesión y no hay copia en el repositorio. Comparte una presentación pública o adjúntala."» · «no puedes hacerlo tú?»
+
+**Observación.** La primera respuesta propuso que el responsable exportara el PDF a mano. Al repreguntar, se descargaron los ficheros de las diapositivas y las dos capturas, y se generó el PDF en local con Chromium. Se revisaron las diapositivas una a una: las tablas, los iconos y las flechas se ven bien.

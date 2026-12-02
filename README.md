@@ -7,7 +7,7 @@ que corresponden a la misma vivienda y enlaza siempre con el anuncio original. T
 | ------------- | ----------------------------------------------------------------------------------------------------------- |
 | Demo          | [buscahogar.vercel.app](https://buscahogar.vercel.app/)                                                     |
 | Código fuente | [github.com/Ignacio27-git/buscahogar](https://github.com/Ignacio27-git/buscahogar)                          |
-| Presentación  | [Buscahogar: presentación del TFM](https://claude.ai/artifact/R4Vvt7wcGyVr636BqaPvHC)                       |
+| Presentación  | [docs/presentacion.pdf](docs/presentacion.pdf) (12 diapositivas, sin iniciar sesión)                        |
 | Vídeo         | [Vídeo de presentación](https://drive.google.com/file/d/1cB76mGCUgo51BFug996WeBIoxoCdBEJP/view?usp=sharing) |
 
 **No hay usuario ni contraseña de prueba:** la aplicación no tiene cuentas ni inicio de sesión.
@@ -140,6 +140,7 @@ Pruebas sin red ni credenciales: `pnpm test`, `pnpm lint` y `pnpm typecheck`.
 | `docs/DEPLOYMENT.md`         | Variables, runbook y CI; la producción real no se ejecutó  |
 | `docs/SEARCH-PERFORMANCE.md` | Mediciones de rendimiento de la búsqueda                   |
 | `ops/backup/README.md`       | Copias de seguridad cifradas y simulacro de restauración   |
+| `docs/presentacion.pdf`      | Diapositivas de la presentación del TFM                    |
 | `docs/VIDEO-SCRIPT.md`       | Guion del vídeo de presentación                            |
 | `docs/DEMO-SCRIPT.md`        | Guion completo de la demo en directo                       |
 | `docs/ROADMAP.md`            | Pasos de desarrollo, con el prompt de cada uno y su estado |
